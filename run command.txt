@@ -1,0 +1,1 @@
+g++ main.cpp Player.cpp Zombie.cpp Bullet.cpp -o ZombieArena -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
